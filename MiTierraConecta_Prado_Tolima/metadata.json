@@ -1,0 +1,6 @@
+{
+  "name": "MiTierra Conecta – Prado",
+  "description": "Ecosistema digital territorial inteligente para el municipio de Prado, Tolima, Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
